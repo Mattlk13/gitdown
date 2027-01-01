@@ -12,7 +12,7 @@
     "filesize": "^10.1.4",
     "get-urls": "^12.1.0",
     "gitinfo": "^2.4.0",
-    "glob": "^10.4.4",
+    "glob": "^15.0.20",
     "jsonfile": "^6.1.0",
     "lodash": "^4.17.21",
     "markdown-contents": "^1.0.11",
